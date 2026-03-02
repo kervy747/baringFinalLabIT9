@@ -1,0 +1,206 @@
+/* ── Add Student Button ── */
+.addStudButton {
+  width: 560px;
+  max-width: 100%;
+  padding: 12px;
+  background-color: rgb(5, 23, 61);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-bottom: 24px;
+}
+.addStudButton:hover {
+  background-color: #0d2a70;
+}
+
+/* ── Student Cards ── */
+.student-list {
+  width: 560px;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.student-card {
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 8px;
+  padding: 16px 20px;
+  position: relative;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.card-header strong {
+  font-size: 1.05rem;
+  color: #1a1a2e;
+}
+
+.student-card p {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 2px 0;
+}
+
+/* ── Dropdown ── */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-btn {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  color: #444;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 110%;
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  min-width: 120px;
+  z-index: 100;
+  overflow: hidden;
+}
+
+.dropdown-menu.show {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f5f7fa;
+}
+
+/* ── Form Card ── */
+.form-card {
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 10px;
+  padding: 36px 40px;
+  width: 560px;
+  max-width: 100%;
+}
+
+.form-card h1 {
+  font-size: 1.6rem;
+  margin-bottom: 24px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.form-group input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline: none;
+  background-color: #f0f4f8;
+}
+
+.form-group input:focus {
+  border-color: #4a90e2;
+  background-color: white;
+}
+
+/* ── Buttons ── */
+.btn-outline {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  background: white;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-outline:hover {
+  background-color: #f0f4f8;
+}
+
+/* ── Login Card ── */
+.login-card {
+  background: white;
+  border: 1px solid #dde3ec;
+  border-radius: 10px;
+  padding: 40px;
+  width: 640px;
+  max-width: 100%;
+  text-align: center;
+}
+
+.login-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 6px;
+  color: #1a1a2e;
+}
+
+.login-subtitle {
+  color: #888;
+  margin-bottom: 28px;
+  font-size: 0.95rem;
+}
+
+.login-card .form-group {
+  text-align: left;
+}
+
+/* ── Logout Button ── */
+.logout-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: #c0392b;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.logout-btn:hover {
+  background-color: #a93226;
+}
+
+/* ── Error Message ── */
+.error-msg {
+  color: #c0392b;
+  background: #fdecea;
+  padding: 10px 14px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  font-size: 0.9rem;
+}
